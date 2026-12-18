@@ -11,12 +11,15 @@ spec:
 
   sourceRepos:
     - https://github.com/rs235/project-argocd.git
+    - https://charts.netbox.oss.netboxlabs.com/
 
   destinations:
     - server: https://kubernetes.default.svc
       namespace: apps
     - server: https://kubernetes.default.svc
       namespace: photo-portfolio-website
+    - server: https://kubernetes.default.svc
+      namespace: netbox
 
   clusterResourceWhitelist:
     - group: ""

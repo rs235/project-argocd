@@ -1,7 +1,5 @@
 # Declarative, continuous deployment for Kubernetes with Argo CD
 
-[![Validate](https://github.com/rs235/project-argocd/actions/workflows/validate.yml/badge.svg)](https://github.com/rs235/project-argocd/actions/workflows/validate.yml)
-
 Argo CD configuration for automatic deployment of applications and configurations on Kubernetes. 
 This repository separates cluster-specific configuration from reusable manifests making it easy to work with multiple clusters. This project expects separate Argo CD instances per cluster and provides multiple root applications for bootstrapping.
 
